@@ -6,7 +6,7 @@ Two paste-in-console scripts for **authorised** web application testing. No inst
 | Script | What it does |
 |---|---|
 | [`devrecon.js`](devrecon.js) | Static + AST + runtime recon. Finds endpoints, parameters, secrets, source maps and technologies in a page's JavaScript, watches live traffic, and flags source-to-sink DOM flows. |
-arcanum.js also does the same thing devrecon does but with more functionalities 
+| [`arcanum.js`](arcanum.js)        |      also does the same thing devrecon does but with more functionalities 
 | [`interceptor.js`](interceptor.js) | Small traffic logger: colour-coded `fetch` / XHR requests and responses, plus writes to token-looking storage keys. Redacts secrets by default. |
 
 ## Quick start
