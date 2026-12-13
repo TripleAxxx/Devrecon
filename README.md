@@ -42,17 +42,9 @@ Discovery -> regex analysis -> AST analysis (Acorn) -> runtime hooks -> correlat
 - It cannot inspect heap contents; memory sampling is size-only and Chrome-only.
 - Response bodies are read from a clone with a size cap and timeout; event streams are skipped.
 
-## Tests
-
-```
-npm install
-npm test
-```
-
-30 behaviour tests run both scripts inside jsdom: non-blocking hooks on stalled streams, `Request` bodies left intact, clean `stop()`, redaction, and the taint heuristic (true positives, sanitizers, scope isolation).
 
 ## Responsible use
 
 Only run this on systems you own or have explicit written permission to test, within the programme's rules. Reports can contain data from the target; do not commit or share them.
 
-MIT licensed.
+
